@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "speed": "50 Mbps",
+    "dataCap": "500 GB",
+    "price": 799.0,
+    "contractMonths": 3
+  },
+  {
+    "id": 2,
+    "speed": "100 Mbps",
+    "dataCap": "1 TB",
+    "price": 1299.0,
+    "contractMonths": 6
+  },
+  {
+    "id": 3,
+    "speed": "300 Mbps",
+    "dataCap": "Unlimited",
+    "price": 2499.0,
+    "contractMonths": 12
+  }
+]
